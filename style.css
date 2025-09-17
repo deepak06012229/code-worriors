@@ -1,0 +1,16 @@
+/* shared small styles */
+body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; }
+
+/* login card */
+.login-card { border-radius: 12px; }
+
+/* sidebar small adjustments */
+aside .card { border-radius: 10px; }
+
+/* QR placeholder */
+.qr-placeholder { width: 80px; height: 80px; display:inline-flex; align-items:center; justify-content:center; font-weight:700; color:#2f855a; }
+
+/* small responsive fix for narrow screens */
+@media (max-width: 767px) {
+  aside { margin-bottom: 1rem; }
+}
